@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and local data
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Common build outputs
+bin/
+obj/
+target/
+build/
+dist/
+coverage/
+
+# Temporary files
+tmp/
+temp/
