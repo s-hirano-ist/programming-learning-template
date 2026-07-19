@@ -9,7 +9,8 @@
 1. このリポジトリを学習対象のプロジェクトとしてコピーします。
 2. `AGENTS.md`に学習対象、目的、経験、利用できるコマンドを記入します。
 3. `docs/learning-plan.md`に学習計画を記入します。
-4. Codexに次のように依頼します。
+4. `docs/learning/README.md`を確認し、学習テーマごとの教材を作る方針を決めます。
+5. Codexに次のように依頼します。
 
 ```bash
 cd /path/to/your-learning-repository
@@ -46,6 +47,7 @@ Codexが起動したら、次の文章を最初の依頼として入力します
 - `AGENTS.md`: Codexに守ってほしい学習方針と作業ルール
 - `docs/learning-plan.md`: 学習テーマと完了条件
 - `docs/learning-log.md`: セッションごとの学習記録
+- `docs/learning/`: 学習テーマごとの説明教材と練習問題
 - `docs/concepts.md`: 概念ごとの理解メモ
 - `docs/verification-checklist.md`: 動作確認のチェックリスト
 - `exercises/README.md`: ハンズオン課題の作成方針
@@ -54,6 +56,7 @@ Codexが起動したら、次の文章を最初の依頼として入力します
 
 - 最初は最小限の機能にする
 - コードを変更した理由を説明する
+- 短い例からプロジェクトのコードへつながる教材を残す
 - 初学者が文法を追えるコメントを残す
 - 正常系だけでなく異常系も確認する
 - 各ステップでビルドやテストを実行する
