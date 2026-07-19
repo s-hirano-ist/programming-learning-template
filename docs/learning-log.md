@@ -6,6 +6,7 @@
 
 - 日付: `<YYYY-MM-DD>`
 - 学習テーマ: `<TOPIC>`
+- 教材: `docs/learning/<MATERIAL>.md`
 - 実装したこと: `<IMPLEMENTATION>`
 
 ## 今日わかったこと
